@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#141121">
+    <title>肉山游戏厅 · Meathill Games</title>
+    <link rel="icon" href="./favicon.svg">
+    <meta
+      name="description"
+      content="来肉山游戏厅玩 Meathill 制作的网页游戏。从夜袭营地、切换天气到画线竞速，打开浏览器就能玩。"
+    >
+    <meta property="og:title" content="肉山游戏厅 · Meathill Games">
+    <meta property="og:image" content="https://games.meathill.com/sunset.webp">
+    <script type="module" crossorigin src="./assets/index-90KwqnAE.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-G38pPKdC.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="./"
+          ><i class="ph-fill ph-game-controller" aria-hidden="true"></i>Meathill
+          <span>Games</span></a
+        >
+        <nav aria-label="游戏厅">
+          <button type="button" class="js" id="favorites" aria-pressed="false">
+            <i class="ph ph-heart" aria-hidden="true"></i>我的收藏
+          </button>
+          <a href="https://github.com/meathill" aria-label="Meathill 的 GitHub"
+            ><i class="ph-fill ph-github-logo" aria-hidden="true"></i
+            ><span class="visually-hidden">GitHub</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero" aria-label="肉山游戏厅">
+        <div class="wrap">
+          <div class="hearts" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h1>肉山游戏厅</h1>
+          <button type="button" class="random js">
+            <i class="ph-fill ph-dice-five" aria-hidden="true"></i>随机玩一个
+          </button>
+        </div>
+      </section>
+      <section class="wrap library" aria-label="游戏库">
+        <div class="bar js">
+ <div class="filters" role="group" aria-label="游戏分类">
+ <button type="button" aria-pressed="true" data-category="全部">全部</button><button type="button" aria-pressed="false" data-category="冒险">冒险</button><button type="button" aria-pressed="false" data-category="动作">动作</button><button type="button" aria-pressed="false" data-category="策略">策略</button><button type="button" aria-pressed="false" data-category="竞速">竞速</button><button type="button" aria-pressed="false" data-category="益智">益智</button>
+ </div>
+ <label class="search"><i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+ <input type="search" placeholder="搜索游戏" aria-label="搜索游戏" autocomplete="off"></label>
+ </div>
+ <div class="shelf">
+ 
+ <article data-game="weather">
+ <a href="https://meathill.github.io/gamejam-switch/">
+ <div class="poster"><img src="./covers/weather.webp" alt="" width="640" height="360" >
+ <span class="play"><i class="ph-fill ph-play" aria-hidden="true"></i> 开始游戏</span></div>
+ <div class="info">
+ <span class="genre">冒险</span>
+ <h2>Weather Shift</h2>
+ <p>切换四种天气，帮小猫救出被洪水围困的居民。</p>
+ </div>
+ </a>
+ <button type="button" class="save js" aria-label="收藏《Weather Shift》" aria-pressed="false"><i class="ph ph-heart" aria-hidden="true"></i></button>
+ </article>
+ <article data-game="rescue">
+ <a href="https://meathill.github.io/wow-dnf/">
+ <div class="poster"><img src="./covers/rescue.webp" alt="" width="640" height="360" >
+ <span class="play"><i class="ph-fill ph-play" aria-hidden="true"></i> 开始游戏</span></div>
+ <div class="info">
+ <span class="genre">动作</span>
+ <h2>余火 · 夜袭兽人营地</h2>
+ <p>潜入营地，绕过哨兵，带着俘虏一起撤离。</p>
+ </div>
+ </a>
+ <button type="button" class="save js" aria-label="收藏《余火 · 夜袭兽人营地》" aria-pressed="false"><i class="ph ph-heart" aria-hidden="true"></i></button>
+ </article>
+ <article data-game="ghost">
+ <a href="https://meathill.github.io/lulu-zhuogui/">
+ <div class="poster"><img src="./covers/ghost.webp" alt="" width="640" height="360" >
+ <span class="play"><i class="ph-fill ph-play" aria-hidden="true"></i> 开始游戏</span></div>
+ <div class="info">
+ <span class="genre">策略</span>
+ <h2>路路捉鬼</h2>
+ <p>盯紧监控，画符布阵，守住深夜的临江市。</p>
+ </div>
+ </a>
+ <button type="button" class="save js" aria-label="收藏《路路捉鬼》" aria-pressed="false"><i class="ph ph-heart" aria-hidden="true"></i></button>
+ </article>
+ <article data-game="pelican">
+ <a href="https://meathill.github.io/pelican-rider/">
+ <div class="poster"><img src="./covers/pelican.webp" alt="" width="640" height="360" >
+ <span class="play"><i class="ph-fill ph-play" aria-hidden="true"></i> 开始游戏</span></div>
+ <div class="info">
+ <span class="genre">竞速</span>
+ <h2>鹈鹕画线大乱斗</h2>
+ <p>边骑边画，和另外三只鹈鹕抢路，限时 90 秒。</p>
+ </div>
+ </a>
+ <button type="button" class="save js" aria-label="收藏《鹈鹕画线大乱斗》" aria-pressed="false"><i class="ph ph-heart" aria-hidden="true"></i></button>
+ </article>
+ <article data-game="hunter">
+ <a href="https://meathill.github.io/wow-dnf-godot/">
+ <div class="poster"><img src="./covers/hunter.webp" alt="" width="640" height="360" loading="lazy">
+ <span class="play"><i class="ph-fill ph-play" aria-hidden="true"></i> 开始游戏</span></div>
+ <div class="info">
+ <span class="genre">动作</span>
+ <h2>猎归</h2>
+ <p>穿过荆丛猎场，用三连击迎战冲来的野猪。</p>
+ </div>
+ </a>
+ <button type="button" class="save js" aria-label="收藏《猎归》" aria-pressed="false"><i class="ph ph-heart" aria-hidden="true"></i></button>
+ </article>
+ <article data-game="sokoban">
+ <a href="https://meathill.github.io/cascade-sokoban/">
+ <div class="poster"><img src="./covers/sokoban.webp" alt="" width="640" height="360" loading="lazy">
+ <span class="play"><i class="ph-fill ph-play" aria-hidden="true"></i> 开始游戏</span></div>
+ <div class="info">
+ <span class="genre">益智</span>
+ <h2>和平推箱子</h2>
+ <p>编排移动指令，推箱入槽，收集下一步的指令。</p>
+ </div>
+ </a>
+ <button type="button" class="save js" aria-label="收藏《和平推箱子》" aria-pressed="false"><i class="ph ph-heart" aria-hidden="true"></i></button>
+ </article>
+ <article data-game="minesweeper">
+ <a href="https://minesweeper.meathill.com/">
+ <div class="poster"><img src="./covers/minesweeper.webp" alt="" width="640" height="360" loading="lazy">
+ <span class="play"><i class="ph-fill ph-play" aria-hidden="true"></i> 开始游戏</span></div>
+ <div class="info">
+ <span class="genre">益智</span>
+ <h2>肉山扫雷</h2>
+ <p>根据数字排除地雷，再用概率热力图复盘。</p>
+ </div>
+ </a>
+ <button type="button" class="save js" aria-label="收藏《肉山扫雷》" aria-pressed="false"><i class="ph ph-heart" aria-hidden="true"></i></button>
+ </article>
+ </div>
+        <div class="empty" hidden>
+          <p role="status"></p>
+          <button type="button">查看全部游戏</button>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a href="https://meathill.com/">© Meathill Studio</a><a href="#top">回到顶部 ↑</a>
+    </footer>
+  </body>
+</html>
